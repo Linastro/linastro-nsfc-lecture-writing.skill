@@ -4,12 +4,14 @@
 
 Applies notes from NSFC proposal-writing lectures to topic selection, argument development, and proposal review, with a focus on the Young Scientists Fund, Category C.
 
-## Install in Codex
+## Install
 
 Authenticate with an account that has repository access before cloning.
 
+Run the command and select your agent when prompted. The skill’s workflow dependencies are listed below.
+
 ```bash
-git clone https://github.com/Linastro/linastro-nsfc-lecture-writing.skill.git "$HOME/.agents/skills/linastro-nsfc-lecture-writing"
+npx skills add https://github.com/Linastro/linastro-nsfc-lecture-writing.skill --skill linastro-nsfc-lecture-writing
 ```
 
 ## Use the skill

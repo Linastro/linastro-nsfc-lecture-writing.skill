@@ -4,12 +4,14 @@
 
 结合国自然申请讲座笔记，协助选题、梳理论证和审阅标书，主要面向青年科学基金项目（C 类）。
 
-## 安装到 Codex
+## 安装
 
 克隆前请使用有仓库访问权限的账号登录。
 
+运行命令后，按提示选择要安装到的智能体。技能所需的配套工具见下方说明。
+
 ```bash
-git clone https://github.com/Linastro/linastro-nsfc-lecture-writing.skill.git "$HOME/.agents/skills/linastro-nsfc-lecture-writing"
+npx skills add https://github.com/Linastro/linastro-nsfc-lecture-writing.skill --skill linastro-nsfc-lecture-writing
 ```
 
 ## 使用技能
